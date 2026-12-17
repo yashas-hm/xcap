@@ -1,0 +1,35 @@
+src/windows/wgc_video_recorder.rs
+  s_ec358b519370dd::t_999c4ca2a4b136 8,11,13,21
+  s_ec358b519370dd::t_b262aee1a8f825 68-71
+  s_ec358b519370dd::t_74a84e84e613f1 102
+  s_ec358b519370dd::t_26f81668b104be 108
+  s_ec358b519370dd::t_8b5eb42dea2180 90,93
+  s_ec358b519370dd::t_7cd647097fe501 109-114
+src/windows/wgc.rs
+  s_ec358b519370dd::t_0dca9a7dbc09ca 44-110
+  s_ec358b519370dd::t_29b792ae5de6a5 215-218,220-236,239-240
+  s_ec358b519370dd::t_c01269c3b6d4ec 256-257,265
+  s_ec358b519370dd::t_690dcd41ee6ace 280,282
+  s_ec358b519370dd::t_ce6c47bd3e0787 141
+  s_ec358b519370dd::t_a9b9a8046cc146 202-203
+  s_ec358b519370dd::t_e2d5e2e9990a6c 128,132
+examples/wgc_device_lost.rs
+  s_ec358b519370dd::t_24b1540a69fef8 1-55
+  s_ec358b519370dd::t_34f271374b7515 56-58
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6c740e4ea693da4ef794ec6629f0ab7d0bc43dea",
+  "prompts": {},
+  "sessions": {
+    "s_ec358b519370dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01112e77-bc4c-4768-8bb4-3108763557b8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yashas H Majmudar <yashas@nestveterinary.com>"
+    }
+  }
+}
