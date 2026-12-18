@@ -1,0 +1,28 @@
+examples/wgc_device_lost.rs
+  s_ec358b519370dd::t_c7f6d8ed7a68ec 7-12,15,22,32-36,43,45,55
+src/windows/wgc.rs
+  s_ec358b519370dd::t_205feff218ad3b 108-113
+  s_ec358b519370dd::t_dad6c1ebf69b20 84-87,89-92
+examples/wgc_device_lost_record.rs
+  s_ec358b519370dd::t_889ac0d98d0fad 8-14,16-19,24,30-36,42-43,49-50,56,59,61-62,64-65
+src/windows/wgc_video_recorder.rs
+  s_ec358b519370dd::t_1a35665636f3a8 200,202-204
+Cargo.toml
+  s_ec358b519370dd::t_12234071381ece 139-146
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "da1984eefe3d0d8047ba6d2ae09bbac4593c4521",
+  "prompts": {},
+  "sessions": {
+    "s_ec358b519370dd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "01112e77-bc4c-4768-8bb4-3108763557b8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yashas H Majmudar <yashas@nestveterinary.com>"
+    }
+  }
+}
